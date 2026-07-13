@@ -14,6 +14,8 @@
 
 **14 Modules &middot; 0 Telemetry Calls &middot; 100% Local Scanning &middot; 7-Day Pro Trial**
 
+**Current version:** `v0.1.9`
+
 </div>
 
 ---
