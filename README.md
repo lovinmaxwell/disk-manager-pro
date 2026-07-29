@@ -180,7 +180,7 @@ via `electron-builder --publish always`, and it's what the in-app auto-updater c
 
 **[diskmanager.pro](https://diskmanager.pro/)** &middot; A local-first macOS system optimizer. Nothing leaves your Mac unless you ask it to.
 
-Bugs or feedback: [feedback@diskmanager.pro](mailto:feedback@diskmanager.pro)
+Bugs or feedback: [1726io.work@gmail.com](mailto:1726io.work@gmail.com)
 
 &copy; 2026 DiskManager. All rights reserved. Not affiliated with Apple Inc. macOS is a trademark of Apple Inc.
 
