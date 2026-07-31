@@ -8,9 +8,9 @@
 
 **[diskmanager.pro](https://diskmanager.pro/)**
 
-[![Download for macOS](https://img.shields.io/badge/Download-macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/lovinmaxwell/disk-manager-pro/releases/latest/download/DiskManager-universal.dmg)
+[![Download for macOS](https://img.shields.io/badge/Download-macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/1726io/disk-manager-pro/releases/latest/download/DiskManager-universal.dmg)
 [![Website](https://img.shields.io/badge/Website-diskmanager.pro-ff3e00?style=for-the-badge)](https://diskmanager.pro/)
-[![Latest Release](https://img.shields.io/github/v/release/lovinmaxwell/disk-manager-pro?style=for-the-badge&label=Latest&color=222)](https://github.com/lovinmaxwell/disk-manager-pro/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/1726io/disk-manager-pro?style=for-the-badge&label=Latest&color=222)](https://github.com/1726io/disk-manager-pro/releases/latest)
 
 **14 Modules &middot; 0 Telemetry Calls &middot; 100% Local Scanning &middot; 7-Day Pro Trial**
 
@@ -138,7 +138,7 @@ macOS 12 Monterey or later &middot; Apple silicon & Intel
 
 <div align="center">
 
-[![Download .dmg](https://img.shields.io/badge/Download-.dmg-ff3e00?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/lovinmaxwell/disk-manager-pro/releases/latest/download/DiskManager-universal.dmg)
+[![Download .dmg](https://img.shields.io/badge/Download-.dmg-ff3e00?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/1726io/disk-manager-pro/releases/latest/download/DiskManager-universal.dmg)
 
 Free download &middot; Free forever &middot; Pro trial included &middot; No account required
 
